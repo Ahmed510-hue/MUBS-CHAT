@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "92501046409",
+    "project_id": "mubs-chat-b3be1",
+    "storage_bucket": "mubs-chat-b3be1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92501046409:android:d1cedee901281081ad8258",
+        "android_client_info": {
+          "package_name": "com.example.mad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlp2JKp6ETNvZAIrr9Az_Rq3ouvJR2Jf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
